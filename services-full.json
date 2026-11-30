@@ -28,9 +28,11 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.freedit.eu",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.nadeko.net",
+      "https://redlib.privacy.deals",
       "https://redlib.reallyaweso.me",
       "https://redlib.thepixora.com",
       "https://redlib.utilibre.org",
@@ -129,6 +131,7 @@
     "fallback": "https://nitter.net",
     "instances": [
       "https://nitter.catsarch.com",
+      "https://nitter.click",
       "https://nitter.femboy.delivery",
       "https://nitter.ip6arpa.uk",
       "https://nitter.mie.foundation",
