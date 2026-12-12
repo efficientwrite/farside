@@ -59,9 +59,7 @@ jobs:
         # Shitter update
         # ==============================================================
         curl -s https://codeberg.org/shitter/shitter/src/branch/master/instances.json | \
-          jq '[
-            .url ] |
-            sort' > nitter-tmp.json
+          jq '[.[].url] | sort' > nitter-tmp.json
 
         jq --slurpfile nitter nitter-tmp.json \
           '( .[] | select(.type == "nitter") )
