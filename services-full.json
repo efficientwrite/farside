@@ -12,7 +12,6 @@
       "https://redlib.privadency.com",
       "https://redlib.r4fo.com",
       "https://redlib.reallyaweso.me",
-      "https://redlib.thepixora.com",
       "https://redlib.utilibre.org",
       "https://safereddit.com"
     ]
@@ -73,7 +72,23 @@
     "test_url": "/jack/status/20",
     "fallback": "https://nitter.net",
     "instances": [
-      "https://nitter.tiekoetter.com"
+      "https://nitter.catsarch.com",
+      "https://nitter.click",
+      "https://nitter.femboy.delivery",
+      "https://nitter.kareem.one",
+      "https://nitter.mie.foundation",
+      "https://nitter.miningtcup.me",
+      "https://nitter.mizuki.st",
+      "https://nitter.netbub.com",
+      "https://nitter.r4fo.com",
+      "https://nitter.tiekoetter.is",
+      "https://nitter.xitter.cc",
+      "https://shi.meowing.de",
+      "https://shitter.privacy2026.st",
+      "https://twiiit.com",
+      "https://twit.0r.cx",
+      "https://xcopy.uk",
+      "https://xnologin.com"
     ]
   },
   {
