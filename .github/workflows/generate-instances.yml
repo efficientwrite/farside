@@ -96,14 +96,11 @@ jobs:
         # apply_update
 
         # ==============================================================
-        # Nitter update
+        # Shitter update
         # ==============================================================
-        curl -s https://status.d420.de/api/v1/instances | \
+        curl -s https://codeberg.org/shitter/shitter/src/branch/master/instances.json | \
           jq '[
-            .hosts |
-            to_entries[] |
-            select(.value.healthy == true) |
-            .value.url ] |
+            .url ] |
             sort' > nitter-tmp.json
 
         jq --slurpfile nitter nitter-tmp.json \
