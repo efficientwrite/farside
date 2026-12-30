@@ -8,7 +8,8 @@
       "https://redlib.hbubli.cc",
       "https://redlib.nadeko.net",
       "https://redlib.privadency.com",
-      "https://redlib.r4fo.com"
+      "https://redlib.r4fo.com",
+      "https://redlib.tiekoetter.com"
     ]
   },
   {
@@ -364,17 +365,6 @@
     "type": "tent",
     "test_url": "/search.php?query=<%=query%>",
     "fallback": "https://tent.sny.sh",
-    "instances": [
-      "https://bandcamp.lurkmore.com",
-      "https://tent.bloat.cat",
-      "https://tent.canine.tools",
-      "https://tent.deep-swarm.xyz",
-      "https://tent.notbig.business",
-      "https://tent.private.coffee",
-      "https://tent.sny.sh",
-      "https://tent.xnand.xyz",
-      "https://tn.dc09.xyz",
-      "https://tn.maid.zone"
-    ]
+    "instances": null
   }
 ]
