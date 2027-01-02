@@ -7,8 +7,7 @@
       "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
       "https://redlib.nadeko.net",
-      "https://redlib.privadency.com",
-      "https://redlib.r4fo.com"
+      "https://redlib.privadency.com"
     ]
   },
   {
@@ -28,7 +27,11 @@
     "type": "invidious",
     "test_url": "/watch?v=eBGIQ7ZuuiU",
     "fallback": "https://invidious.snopyta.org",
-    "instances": null
+    "instances": [
+      "https://invidious.nerdvpn.de",
+      "https://invidious.tiekoetter.com",
+      "https://yt.chocolatemoo53.com"
+    ]
   },
   {
     "type": "piped",
